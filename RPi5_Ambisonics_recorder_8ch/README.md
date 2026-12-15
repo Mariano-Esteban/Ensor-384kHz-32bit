@@ -7,7 +7,14 @@ It captures raw 8-channel A-Format audio, performs real-time background conversi
 
 ---
 ![Ensor-16_Channels](https://github.com/Mariano-Esteban/Ensor-384kHz-32bit/blob/main/Ensor_16_Channels/images/Ensor-16_channels.jpg)
+
+---
 ![Ensor-16_Channels](https://github.com/Mariano-Esteban/Ensor-384kHz-32bit/blob/main/Ensor_16_Channels/images/11.jpg)
+
+---
+![Ensor-16_Channels](https://github.com/Mariano-Esteban/Ensor-384kHz-32bit/blob/main/Ensor_16_Channels/images/RPI5_Ensor-16_Channels_Sphera-8_MIC.jpg)
+
+---
 
 ## Features
 
