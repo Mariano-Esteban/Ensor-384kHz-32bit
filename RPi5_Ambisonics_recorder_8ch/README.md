@@ -6,6 +6,8 @@ An autonomous, headless 8-channel Ambisonics audio recorder designed for Raspber
 It captures raw 8-channel A-Format audio, performs real-time background conversion to 2nd-order B-Format (ACN/SN3D with rigid-sphere radial equalization) and Binaural stereo, and manages scheduled power cycles via the hardware Real-Time Clock (RTC).
 
 ---
+![Ensor-16_Channels](https://github.com/Mariano-Esteban/Ensor-384kHz-32bit/blob/main/Ensor_16_Channels/images/Ensor-16_channels.jpg)
+
 
 ## Features
 
