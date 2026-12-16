@@ -247,7 +247,7 @@ nano /media/ensor/Ensor384/ambisonics.conf
 ```ini
 [RECORDING]
 # Enable or disable recording on boot (yes / no)
-recorder = yes
+recorder = no
 
 # Total session duration in seconds (0 = record continuously until stopped)
 # Example for 6 hours: 21600
@@ -426,13 +426,22 @@ To change the scheduled wake-up time without recording immediately:
 
 To automate the Raspberry Pi 5 system setup (dependencies, I2C, USB auto-mount in `/etc/fstab`, I2S overlay installation, `systemd` service, and RTC bootloader EEPROM settings), use the included `setup.sh` script:
 
-1. Save the script inside the `Ensor384` as `setup.sh`.
-2. On a freshly installed Raspberry Pi 5 (with the USB flash drive connected at `/dev/sda1`), run:
+1. Download Ambisonics_recorder_8ch.zip
+
+ensor@Ensor384:~ $ curl -L -o Ambisonics_recorder_8ch.zip  "https://github.com/Mariano-Esteban/Ensor-384kHz-32bit/blob/main/RPi5_Ambisonics_recorder_8ch/Ambisonics_recorder_8ch.zip?raw=true"
+
+2.  `unzip Ambisonics_recorder_8ch.zip`
+
+3.   `chmod +x /home/ensor/Ensor/*.*`
+
+4. On a freshly installed Raspberry Pi 5 (with the USB flash drive connected at `/dev/sda1`), run:
    ```bash
-   sudo bash /media/ensor/Ensor384/setup.sh
+   sudo bash setup.sh
    ```
    *(If the USB flash drive appears under a different device name, such as `/dev/sdb1`, pass it as an argument: `sudo bash setup.sh /dev/sdb1`).*
-3. Once finished, reboot the system to apply kernel overlays and EEPROM settings:
+5. Once finished, reboot the system to apply kernel overlays and EEPROM settings:
    ```bash
    sudo reboot
    ```
+
+
