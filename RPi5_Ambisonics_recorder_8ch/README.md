@@ -113,7 +113,7 @@ Place `ambisonics.conf` in the root of the mounted USB drive (`/media/ensor/Enso
 ```ini
 [RECORDING]
 # Enable or disable recording on boot (yes / no)
-recorder = yes
+recorder = no
 
 # Total session duration in seconds (0 = record continuously until stopped)
 duration = 10
