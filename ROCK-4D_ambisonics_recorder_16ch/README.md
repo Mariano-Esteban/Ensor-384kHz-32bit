@@ -127,7 +127,21 @@ Recordings are automatically organized on the USB drive by date and daily sessio
                 └── Binaural/
                     └── YYYYMMDD_HHMMSS_Bi.wav  # Binaural stereo render
 ```
+## Usage
 
+### Field Recorder (`rock-4d_ambisonics_recorder.py`)
+* **Manual Test Recording (ignores `recorder = no` and does not shut down):**
+  ```bash
+  python3 rock-4d_ambisonics_recorder.py 10
+  ```
+* **Arm RTC Alarm & Power Off (before field deployment):**
+  ```bash
+  python3 rock-4d_ambisonics_recorder.py --alarm
+  ```
+* **Check Service Logs:**
+  ```bash
+  journalctl -u rock-4d_ambisonics_recorder.service -n 30 --no-pager
+  ```
 ---
 
 ## Monitoring & Troubleshooting
