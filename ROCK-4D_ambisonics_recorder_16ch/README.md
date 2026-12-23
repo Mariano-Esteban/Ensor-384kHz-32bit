@@ -144,3 +144,28 @@ Recordings are automatically organized on the USB drive by date and daily sessio
   ```bash
   sudo hwclock -r -f /dev/rtc0
   ```
+* **Check RTC wakealarm status:**
+  ```bash
+  cat /proc/driver/rtc | grep alrm
+  ```
+  Displays the scheduled alarm time in **UTC** (or empty if no alarm is currently armed).
+
+---
+
+## References
+* Fliege, J., & Maier, U. (1999). *The distribution of points on the sphere and corresponding cubature formulae*. IMA Journal of Numerical Analysis, 19(2), 317–334.
+* Rafaely, B. (2015). *Fundamentals of Spherical Array Processing*. Springer.
+* Texas Instruments. *TLV320ADC6140 Quad-Channel 768-kHz Burr-Brown Audio ADC Datasheet (SBAS924)*.
+
+---
+
+## Acknowledgments
+
+Developed and documented with the assistance of **Google Gemini**.
+
+---
+
+## License
+
+This project is licensed under the **Apache-2.0 license**
+
