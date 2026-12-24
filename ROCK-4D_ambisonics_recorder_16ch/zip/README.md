@@ -29,9 +29,9 @@ An autonomous, battery-friendly **16-channel 3rd-order Ambisonics field recorder
 
 ## Fliege-Maier 16-Node Spherical Quadrature Geometry (R = 75 mm)
 
-Exact Cartesian coordinates (in millimeters) and spherical quadrature weights (\(\sum w_i = 4\pi\)) mapped to each hardware ADC chip and TDM slot:
+Exact Cartesian coordinates (in millimeters) and spherical quadrature weights ($\sum w_i = 4\pi$) mapped to each hardware ADC chip and TDM slot:
 
-| Mic # | I2C Chip | TDM Slot | X (mm) | Y (mm) | Z (mm) | Quadrature Weight (\(w_i\)) |
+| Mic # | I2C Chip | TDM Slot | X (mm) | Y (mm) | Z (mm) | Quadrature Weight ($w_i$) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **1** | `0x4C` | `0` | `0.000000` | `0.000000` | `75.000000` | `0.755674118356721` |
 | **2** | `0x4C` | `1` | `56.548412` | `0.000000` | `49.267404` | `0.755673975187776` |
