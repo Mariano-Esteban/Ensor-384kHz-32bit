@@ -291,6 +291,7 @@ Power measurements for the complete system (**Radxa Rock-4D + 4 × TLV320ADC6140
 ## Acknowledgments
 
 Developed and documented with the assistance of **Google Gemini**.
+
 ---
 
 ## License
