@@ -100,7 +100,7 @@ echo 'UUID=XXXX-XXXX  /media/rock/Ensor384  exfat  defaults,nofail,x-systemd.dev
 ```
 
 ### 4. Enable `systemd` Service
-Install the service unit at `/etc/systemd/system/rock-4d_ambisonics-recorder.service`:
+Install the service unit at `/etc/systemd/system/rock-4d_ambisonics_recorder.service`:
 ```ini
 [Unit]
 Description=Autonomous 16-Channel Ambisonic Field Recorder (Radxa Rock-4D)
@@ -113,9 +113,11 @@ Type=oneshot
 User=rock
 Group=audio
 SupplementaryGroups=i2c gpio
-WorkingDirectory=/home/rock/rock-4d_ambisonics_recorder
+WorkingDirectory=/home/rock/Ensor
+
+ExecStartPre=+/usr/sbin/hwclock -s -f /dev/rtc0
 ExecStartPre=/bin/sleep 3
-ExecStart=/usr/bin/python3 -u /home/rock/rock-4d_ambisonics_recorder/ambisonics_recorder.py
+ExecStart=/usr/bin/python3 -u /home/rock/Ensor/ambisonics_recorder.py
 KillSignal=SIGINT
 TimeoutStopSec=30
 StandardOutput=journal
@@ -128,7 +130,7 @@ WantedBy=multi-user.target
 Enable the service:
 ```bash
 sudo systemctl daemon-reload
-sudo systemctl enable rock-4d_ambisonics-recorder.service
+sudo systemctl enable rock-4d_ambisonics_recorder.service
 ```
 
 ---
