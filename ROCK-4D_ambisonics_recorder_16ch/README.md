@@ -191,23 +191,6 @@ POWER_ON_TIME = 19:30
 
 ## Usage
 
-### Field Recorder (`rock-4d_ambisonics_recorder.py`)
-* **Manual Test Recording (ignores `recorder = no` and does not shut down):**
-  ```bash
-  python3 rock-4d_ambisonics_recorder.py 10
-  ```
-* **Arm RTC Alarm & Power Off (before field deployment):**
-  ```bash
-  python3 rock4d_ambisonics_recorder.py --alarm
-  ```
-* **Check Service Logs:**
-  ```bash
-  journalctl -u rock-4d_ambisonics-recorder.service -n 30 --no-pager
-  ```
-
-
-## Usage
-
 ### 1. Scheduled Autonomous Recording
 1. Set `recorder = yes` and configure `POWER_ON_TIME` in `rock-4d_ambisonics.conf`.
 2. Arm the initial wake-up alarm and enter low-power sleep mode:
