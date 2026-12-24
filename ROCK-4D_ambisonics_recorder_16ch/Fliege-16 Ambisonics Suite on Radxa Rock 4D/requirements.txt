@@ -1,0 +1,15 @@
+# Core numerical & DSP libraries
+numpy>=1.26.0,<3.0.0
+scipy>=1.11.0
+
+# Spatial audio & Ambisonics processing (Fliege-Maier grids, SHT, MagLS)
+spaudiopy>=0.2.0
+
+# Audio file I/O (requires libsndfile1 on Linux)
+soundfile>=0.12.1
+
+# Real-time PortAudio/JACK I/O (requires libportaudio2 on Linux)
+sounddevice>=0.4.6
+
+# Acoustic energy map visualization
+matplotlib>=3.8.0
