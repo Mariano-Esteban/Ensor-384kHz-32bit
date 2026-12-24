@@ -156,8 +156,8 @@ sample_rate = 48000
 
 [ACOUSTICS]
 i2c_bus = 1
-max_gain_db = 18.0
-highpass_hz = 45.0
+max_gain_db = 10.0
+highpass_hz = 60.0
 sphere_radius = 0.075
 
 # Individual PGA gain for the 16 channels (TLV320ADC6140). Valid range: 0 to 42 dB
@@ -179,7 +179,7 @@ channel_15 = 36
 channel_16 = 36
 
 [OUTPUT]
-generate_b_format = true
+generate_b_format = false
 generate_binaural = true
 
 [ALARM]
@@ -191,14 +191,14 @@ POWER_ON_TIME = 19:30
 
 ## Usage
 
-### Field Recorder (`ambisonics_recorder.py`)
+### Field Recorder (`rock-4d_ambisonics_recorder.py`)
 * **Manual Test Recording (ignores `recorder = no` and does not shut down):**
   ```bash
-  python3 ambisonics_recorder.py 10
+  python3 rock-4d_ambisonics_recorder.py 10
   ```
 * **Arm RTC Alarm & Power Off (before field deployment):**
   ```bash
-  python3 ambisonics_recorder.py --alarm
+  python3 rock4d_ambisonics_recorder.py --alarm
   ```
 * **Check Service Logs:**
   ```bash
@@ -291,7 +291,6 @@ Power measurements for the complete system (**Radxa Rock-4D + 4 × TLV320ADC6140
 ## Acknowledgments
 
 Developed and documented with the assistance of **Google Gemini**.
-
 ---
 
 ## License
