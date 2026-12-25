@@ -142,7 +142,7 @@ Place `rock-4d_ambisonics.conf` in the root of `/media/rock/Ensor384/`:
 ```ini
 [RECORDING]
 # Enable or disable autonomous recording on boot (yes / no)
-recorder = yes
+recorder = no
 
 # Total session duration in seconds (0 = record continuously until stopped)
 duration = 600
