@@ -117,7 +117,7 @@ WorkingDirectory=/home/rock/Ensor
 
 ExecStartPre=+/usr/sbin/hwclock -s -f /dev/rtc0
 ExecStartPre=/bin/sleep 3
-ExecStart=/usr/bin/python3 -u /home/rock/Ensor/ambisonics_recorder.py
+ExecStart=/usr/bin/python3 -u /home/rock/Ensor/rock-4d_ambisonics_recorder.py
 KillSignal=SIGINT
 TimeoutStopSec=30
 StandardOutput=journal
