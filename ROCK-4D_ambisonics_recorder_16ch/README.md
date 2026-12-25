@@ -155,7 +155,7 @@ alsa_device = hw:CARD=sai2tdm16master,DEV=0
 sample_rate = 48000
 
 [ACOUSTICS]
-i2c_bus = 1
+i2c_bus = 8
 max_gain_db = 10.0
 highpass_hz = 60.0
 sphere_radius = 0.075
